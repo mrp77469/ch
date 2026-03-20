@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f3d2e, #14532d, #064e3b);
+  color: #e6fffa;
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  width: 600%;
+  transition: transform 0.8s ease;
+}
+
+.slide {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  animation: fadeIn 2s ease;
+}
+
+p {
+  font-size: 1.2rem;
+  animation: fadeIn 3s ease;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a34a;
+  transform: scale(1.1);
+}
+
+.nav {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Stars */
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  animation: twinkle 2s infinite alternate;
+}
+
+/* Moon */
+.moon {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 80px;
+  height: 80px;
+  background: #fef9c3;
+  border-radius: 50%;
+  box-shadow: -15px 0 0 5px #064e3b;
+  animation: glow 2s infinite alternate;
+}
+
+/* Floating */
+.floating {
+  position: absolute;
+  font-size: 20px;
+  animation: float 6s infinite ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes twinkle {
+  from {opacity: 0.2;}
+  to {opacity: 1;}
+}
+
+@keyframes glow {
+  from {box-shadow: -15px 0 10px 5px #064e3b;}
+  to {box-shadow: -15px 0 25px 10px #bbf7d0;}
+}
+
+@keyframes float {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-20px);}
+  100% {transform: translateY(0);}
+}
